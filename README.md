@@ -22,6 +22,7 @@ _Please read the [contributing guidelines](contributing.md) before contributing.
 
 ## Tools & CLI
 
+- [FathomPulse](https://fathompulse.app) - Android app that imports Postman v2.1 collections and environments and runs them from a phone, with pm.test assertions and per-request results.
 - [Newman](https://github.com/postmanlabs/newman) - Official CLI runner for collections in CI/CD pipelines.
 - [Postman CLI](https://learning.postman.com/docs/postman-cli/postman-cli-overview) - First-party CLI with authentication and performance testing.
 - [postman-code-generators](https://github.com/postmanlabs/postman-code-generators) - Generate code snippets from requests.
