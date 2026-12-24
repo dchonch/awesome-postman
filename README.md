@@ -39,6 +39,7 @@ _Please read the [contributing guidelines](contributing.md) before contributing.
 - [Postman Beginner's Course](https://www.youtube.com/watch?v=VywxIQ2ZXw4) - Free YouTube course on API testing fundamentals.
 - [API Testing and Development with Postman, 2nd Edition](https://www.packtpub.com/en-us/product/api-testing-and-development-with-postman-9781804617908) - Comprehensive guide to API testing with Postman.
 - [Postman Flows: Next Generation of API Development](https://blog.postman.com/postman-flows-the-next-generation-of-software-development) - Introduction to Flows for API automation.
+- [Testing order fulfillment with Postman CLI](https://quicksummit.net/posts/bruno-vs-postman-missing-order-alerts/) - Compare accepted and received order IDs to catch overdue orders that status-only checks miss.
 
 ## CI/CD Integration
 
